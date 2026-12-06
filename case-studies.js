@@ -562,6 +562,31 @@ window.CASE_STUDIES = [
     ]
    },
    {
+    "title": "Recognition",
+    "level": 1,
+    "blocks": [
+     {
+      "k": "p",
+      "html": "On 21 April 2025, at the 17th Civil Services Day at Vigyan Bhawan, New Delhi, a session was held on Uttar Pradesh's Aspirational Blocks Programme. The Principal Secretary of the state's Planning Department presented the journey of the programme and of the CM Fellowship there, and my Madhubani painting was part of that presentation."
+     },
+     {
+      "k": "p",
+      "html": "The Planning Department's annual report for 2024–25 lists it first among the fellows' commendable works: a Madhubani painting made to spread awareness about early ANC registration, used as a banner in development blocks, with the money from selling its prints buying weighing instruments for four Anganwadi Centres."
+     },
+     {
+      "k": "img",
+      "src": "img/madhubani-report.jpg",
+      "cap": "Aspirational Blocks Programme Annual Report 2024–25, Planning Department, Government of Uttar Pradesh, page 48",
+      "w": 1194,
+      "h": 1800
+     },
+     {
+      "k": "p",
+      "html": "<a href=\"https://epariyojana.up.gov.in/TABP/GOS/Planning%20Book_.pdf\" target=\"_blank\" rel=\"noopener\">Read the annual report (PDF, in Hindi; page 48)</a>"
+     }
+    ]
+   },
+   {
     "title": "Impact on End Users & Administration",
     "level": 1,
     "blocks": [
